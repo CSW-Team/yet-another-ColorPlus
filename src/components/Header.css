@@ -1,39 +1,51 @@
+.site-nav {
+  border-bottom: 1px solid #e2e8f0;
+}
+
 .logo {
   margin-top: 15px;
   margin-bottom: 15px;
   height: 50px;
+  display: block;
 }
 
 .upheader {
   background-color: #c9d5ee;
   display: flex;
   align-items: center;
-  vertical-align: middle;
   justify-content: center;
 }
+
 .menu {
   background-color: #ffffff;
-  height: 3.5rem;
+  display: flex;
+  min-height: 3.5rem;
 }
 
 .menu-item {
-  display: inline-block;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: rgb(59, 59, 59);
-  font-size: 1.2rem;
-  font-style: bold;
-  line-height: 3.5rem;
-  width: 33.3333%;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0.75rem 0.5rem;
   text-align: center;
   cursor: pointer;
-  transition: background-color 0.3s;
+  transition: background-color 0.2s, color 0.2s;
   text-decoration: none;
+  border-bottom: 3px solid transparent;
 }
 
 .menu-item:hover {
-  background-color: #cdfff3;
+  background-color: #eef6ff;
 }
 
 .menu-item:active,
 .menu-item.active {
-  background-color: #9cd7ee;
+  background-color: #dfeafc;
+  color: #1e293b;
+  border-bottom-color: #6667ab;
 }
